@@ -21,8 +21,7 @@
  * Postman
 
 ## Future Improvements
-* Authentication & Authorization 
-* DTO validation
+* Global Exception Handling 
 * Unit testing
 * Docker Deployment
   
